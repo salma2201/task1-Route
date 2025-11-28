@@ -1,0 +1,12 @@
+1-forEach():A method you call on an array,Executes a function once for each element,Must be used only on arrays
+for...of:A loop used to iterate over iterables:arrays,strings,Maps,You can use break, continue, and return.
+2-
+3-==:Compares values only.
+===:Compares value and datatype.
+4-try...catch: block lets handle errors in your code without crashing the program.
+it's important in async because Async operations can fail at any time,Without proper error handling, your program may crash
+5-Conversion:convert a value from one type to another.
+Ex:let num = Number("123"); 
+console.log(num);
+Coercion:Js automatically converts types during operations
+"5" + 3 
